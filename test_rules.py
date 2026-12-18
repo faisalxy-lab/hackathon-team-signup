@@ -18,7 +18,8 @@ LIMIT_CASES = [
 # team_status(members, hours_since_drop)  ->  "active", "waiting" or "cancelled"
 SPECIAL_CASES = [
     (3, 5, "active"),  # example: team still has enough members
-    # add TC3 and TC4 here, one per line
+    (2, 23, "waiting"),  # TC3: team within 24 hour grace period
+    (2, 25, "cancelled"),  # TC4: team past 24 hour grace period
 ]
 
 
